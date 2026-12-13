@@ -67,9 +67,6 @@ A web-based application that detects toxic comments in real-time using Natural L
 - Integrated an ML model with a frontend interface
 - Learned full-stack development and API communication
 
- 🙋‍♀️ Author
-Amruta Deokar
-🔗 GitHub: [@amrutadeokar](https://github.com/amrutadeokar)
 
 ## 📝 License
 
